@@ -6,7 +6,7 @@
 
 ## מבנה הקבצים
 
-כל הקבצים במאגר נמצאים כרגע בתיקייה הראשית. בעמודה "מיקום מקורי" מופיע המקום של כל קובץ בפרויקט Vite. המיקום נקבע לפי נתיבי הייבוא (`@/components/ui`, `@/hooks`) ולפי `components.json`.
+הקבצים מסודרים במבנה הסטנדרטי של פרויקט Vite. המבנה נקבע לפי נתיבי הייבוא (`@/components/ui`, `@/hooks`) ולפי `components.json`.
 
 ### עמודי האתר (`src/pages/`)
 
@@ -31,13 +31,13 @@
 | `use-mobile.tsx` | בודק אם רוחב המסך קטן מ-768px |
 | `use-toast.ts` | מנהל הודעות toast |
 
-### נכסים וקבצים סטטיים
+### נכסים וקבצים סטטיים (`src/assets/`, `public/`)
 
 | קובץ | הסבר |
 |------|------|
-| `logo.jpg` | הלוגו של החברה |
-| `construction-cranes.jpg` | תמונת רקע של עגורני בנייה |
-| `robots.txt` | מתיר לכל מנועי החיפוש לסרוק את האתר (שייך ל-`public/`) |
+| `src/assets/logo.jpg` | הלוגו של החברה |
+| `src/assets/construction-cranes.jpg` | תמונת רקע של עגורני בנייה |
+| `public/robots.txt` | מתיר לכל מנועי החיפוש לסרוק את האתר |
 
 ### קבצי תצורה (בתיקייה הראשית)
 
@@ -47,13 +47,13 @@
 | `package.json` | התלויות והסקריפטים (`dev`, `build`, `lint`, `preview`) |
 | `components.json` | הגדרות shadcn/ui והכינויים (aliases) לנתיבים |
 | `eslint.config.js` | הגדרות ESLint ל-TypeScript ו-React |
-| `gitignore.txt` | תוכן קובץ `.gitignore`. צריך לשנות את שמו ל-`.gitignore` |
+| `.gitignore` | קבצים ותיקיות ש-Git מתעלם מהם (`node_modules`, `dist` ועוד) |
 
 ## הרצת הפרויקט
 
 **שימו לב:** המאגר מכיל רק חלק מקבצי הפרויקט ולא יעבוד כמו שהוא. חסרים בו בין היתר `src/main.tsx`, `App.tsx`, רכיבים כמו `Header`, `Footer`, `HeroSection` ו-`ContactSection`, `src/lib/utils.ts`, `vite.config.ts`, `tailwind.config.ts`, `tsconfig.json` ו-`src/index.css`.
 
-אחרי שמשלימים את הקבצים החסרים (למשל מהפרויקט ב-Lovable) ומחזירים כל קובץ למקומו, אפשר להריץ:
+אחרי שמשלימים את הקבצים החסרים (למשל מהפרויקט ב-Lovable), אפשר להריץ:
 
 ```bash
 npm install        # התקנת תלויות
